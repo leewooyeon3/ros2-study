@@ -13,9 +13,9 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='dtw00',
-    maintainer_email='GitHub leewooyeon3@gmail.com',
-    description='TODO: Package description',
+    maintainer='leewooyeon3',
+    maintainer_email='leewooyeon3@gmail.com',
+    description='ROS2 study: topic and service examples',
     license='Apache-2.0',
     extras_require={
         'test': [
@@ -24,7 +24,10 @@ setup(
     },
     entry_points={
         'console_scripts': [
-            'talker = my_first_pkg.talker:main' , 'listener = my_first_pkg.listener:main' ,
+            'talker = my_first_pkg.talker:main',
+            'listener = my_first_pkg.listener:main',
+            'estop_server = my_first_pkg.estop_server:main',
+            'estop_client = my_first_pkg.estop_client:main',
         ],
     },
 )
